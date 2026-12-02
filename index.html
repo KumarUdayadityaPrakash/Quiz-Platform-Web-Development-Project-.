@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Quiz Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <header id="main-header">
+    <nav class="nav-bar">
+      <h1 class="site-title">Quiz Portal</h1>
+      <ul class="nav-list">
+        <li><a href="#quiz-box">Quiz</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-wrapper">
+
+    
+    <section id="quiz-box" class="panel">
+      <h2>Select a Quiz Topic</h2>
+
+      <form id="start-form">
+        <div class="field">
+          <label for="student-name">Your Name:</label>
+          <input type="text" id="student-name" placeholder="Enter your name">
+        </div>
+
+        <div class="field">
+          <label for="roll-number">Roll No.:</label>
+          <input type="text" id="roll-number" placeholder="Enter your roll number">
+        </div>
+
+        <div class="field">
+          <label for="topic-choice">Choose Topic (15 Questions Each):</label>
+          <select id="topic-choice">
+            <option value="">-- Select a Topic --</option>
+            <option value="Web Development">1. Web Development</option>
+            <option value="Python">2. Python</option>
+            <option value="Java">3. Java</option>
+            <option value="C">4. C</option>
+          </select>
+        </div>
+
+        <p id="form-message" class="error-text"></p>
+        <button type="submit" id="start-btn" class="btn">Start Quiz</button>
+      </form>
+
+      
+      <div id="quiz-area" class="hidden">
+        <div class="quiz-header">
+          <span id="active-topic-label">Topic: </span>
+          <span id="q-progress">Question 1 of 15</span>
+        </div>
+
+        <h3 id="q-text">Question</h3>
+        <div id="q-options" class="options-box"></div>
+
+        <div class="quiz-buttons">
+          <button type="button" id="prev-btn" class="btn btn-light">Previous</button>
+          <button type="button" id="next-btn" class="btn">Next</button>
+          <button type="button" id="finish-btn" class="btn hidden">Submit Quiz</button>
+        </div>
+      </div>
+
+      
+      <div id="result-area" class="hidden">
+        <div class="result-summary-box">
+          <h2 class="result-heading">Assessment Result</h2>
+          <p id="candidate-info" class="candidate-line"></p>
+
+          <div class="score-ring">
+            <span id="score-percent" class="score-percent-text">0%</span>
+            <span id="score-fraction" class="score-fraction-text">0 / 15 Correct</span>
+          </div>
+
+          <p id="result-remark" class="remark-line"></p>
+          <button type="button" id="retake-btn" class="btn">Retake Quiz</button>
+        </div>
+
+        <h3>Answer Review</h3>
+        <div id="review-list"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="main-footer">
+    <p>Web Development Project | <a href="#top">Go to Top</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
